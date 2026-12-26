@@ -1,8 +1,6 @@
-# Rabbithole
+<h1 align="center">Rabbithole</h1>
 
-A daily Wikipedia-navigation puzzle — "wiki golf." Get from a **start** article to a
-**target** article using only the real links *inside* live Wikipedia pages. Every link you
-click is a stroke; you're scored against a par set by a pre-verified shortest path.
+<p align="center"><b>A daily Wikipedia-navigation puzzle — "wiki golf".</b></p>
 
 **▶ Play it: [rabbithole.midnightdev.dev](https://rabbithole.midnightdev.dev)**
 
