@@ -54,3 +54,7 @@ Practice any hole by number via `?hole=N` (bypasses the daily gate).
 - Content is from Wikipedia under CC BY-SA 4.0; this project is not affiliated with the
   Wikimedia Foundation.
 - Built with Next.js (App Router) + React + Tailwind, deployed on Vercel.
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
